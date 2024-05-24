@@ -27,6 +27,12 @@ git remote add origin https://github.com/[본인 github 계정]/your-project
 git push origin master
 ```
 
+- 최초 커밋 후 푸시할 때 또는 다음 커밋 후 푸시할 때 다음 명령어를 입력해야할 수도 있다.
+
+```
+git push --set-upstream origin master
+```
+
 ### 참고 링크
 
 - [git init 명령어로 Git 저장소 생성하기](https://www.daleseo.com/git-init/)
