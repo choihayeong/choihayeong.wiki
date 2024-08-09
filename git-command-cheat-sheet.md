@@ -61,14 +61,14 @@ git branch new-branch-name
 - 다른 브랜치로 이동(switch) `git branch [이동할 브랜치 이름]`
 
 ```bash
-git branch migrated-branch
+git switch migrated-branch
 ```
 
 - 브랜치 체크아웃(checkout)
 
 ```bash
-git branch new-branch-name
-git branch main
+git checkout new-branch-name
+git checkout main
 ```
 
 ## push & pull
