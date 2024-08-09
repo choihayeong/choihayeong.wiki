@@ -71,6 +71,12 @@ git checkout new-branch-name
 git checkout main
 ```
 
+- 로컬 브랜치 삭제
+
+```bash
+git branch -d old-branch-name
+```
+
 ## push & pull
 
 > stage 에서 add -> commit 이후에 저장소에 작업물을 올려야할 때 push 명령어를 사용한다. 작업물이 업데이트 되었다면 pull 명령어를 사용하여 받으면 된다.
