@@ -92,3 +92,7 @@ git push origin
 ```bash
 git pull
 ```
+
+#### References
+
+- [git command cheat sheet (pdf)](https://education.github.com/git-cheat-sheet-education.pdf)
