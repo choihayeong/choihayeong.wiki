@@ -11,3 +11,8 @@ corepack prepare pnpm@latest --activate
 ```bash
 pnpm install
 ```
+
+<hr />
+
+#### Reference
+- [Stackoverflow](https://stackoverflow.com/questions/70577085/nodejs-will-not-enable-corepack-operation-not-permitted)
